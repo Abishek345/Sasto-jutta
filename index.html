@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sasto Jutta - Find your next everyday sneakers and streetwear favourites.">
+  <title>Sasto Jutta | Step Into Your Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">PRE-LOVED SNEAKERS. DREAM-SHOE PRICES. <span>WELCOME TO SASTO JUTTA.</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Sasto Jutta home">
+      <span class="brand-mark">SJ</span><span class="brand-name">SASTO <b>JUTTA</b><small>STEP INTO YOUR STYLE.</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">Our story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="accountButton">Sign in</button>
+      <button class="icon-button" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="cart-button" id="openCart">Bag <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR DREAM BRANDS, FOR LESS</p>
+        <h1>YOUR DREAM<br><em>SHOE. LESS.</em></h1>
+        <p class="hero-text">Love the look, skip the full price. Discover pre-loved sneakers and footwear from sought-after brands at more affordable prices.</p>
+        <a class="button button-light" href="#shop">Shop pre-loved shoes <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> DREAM BRANDS. SMARTER PRICES.</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-stamp">SASTO<br>JUTTA<span>®</span></div>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1100&q=85" alt="Bold red athletic sneaker">
+        <div class="vertical-label">MOVE YOUR WAY · EST. 2026</div>
+      </div>
+    </section>
+
+    <section class="brand-strip" aria-label="Featured brands">
+      <span>PRE-LOVED. STILL ICONIC.</span><b>NIKE</b><b>adidas</b><b>PUMA</b><b>NEW BALANCE</b><b>ASICS</b><b>SKECHERS</b>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE LINE-UP</p><h2>Your dream pair,<br><em>within reach.</em></h2></div>
+        <p>Second-hand finds from the brands you love.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All shoes</button>
+          <button class="filter" data-filter="Sneakers">Sneakers</button>
+          <button class="filter" data-filter="Casual">Casual</button>
+          <button class="filter" data-filter="Slides">Slides</button>
+        </div>
+        <div class="toolbar-right">
+          <input id="searchInput" class="search-input" type="search" placeholder="Search shoes..." aria-label="Search shoes">
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option>
+          </select>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="collection-banner" id="collections">
+      <div><p class="eyebrow">GIVE GREAT SHOES A SECOND STORY</p><h2>Big style.<br><em>Smarter spend.</em></h2><a href="#shop" class="text-link">Shop the collection ↗</a></div>
+      <div class="banner-image"><img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1100&q=85" alt="Classic casual sneakers"></div>
+      <div class="banner-number">01<span>/</span>03</div>
+    </section>
+
+    <section class="perks section-wrap">
+      <div><span class="perk-icon">✳</span><h3>Everyday picks</h3><p>Styles for your daily rotation.</p></div>
+      <div><span class="perk-icon">↗</span><h3>Easy ordering</h3><p>Add your favourites to your bag.</p></div>
+      <div><span class="perk-icon">♡</span><h3>Made for you</h3><p>Find a look that feels like you.</p></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-monogram">SJ<span>.</span></div>
+      <div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Style should feel<br><em>like you.</em></h2><p>Sasto Jutta makes sought-after footwear more accessible. We bring you second-hand shoes from popular brands, so you can enjoy the styles you dream about at prices that are easier on your pocket. Every pair is pre-loved, so check its photos and condition details before ordering.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">SJ</span><span class="brand-name">SASTO <b>JUTTA</b><small>STEP INTO YOUR STYLE.</small></span></a>
+    <p>Your dream shoes, at a friendlier price.</p><span>© 2026 Sasto Jutta. All rights reserved.</span>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="drawer-head"><h2>Your bag <span id="drawerCount">(0)</span></h2><button id="closeCart" aria-label="Close bag">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">Rs. 0</strong></div><p>Pre-loved shoes can show signs of wear. Check each product's condition and photos before ordering.</p><button class="button button-dark" id="checkoutButton">Ask about your order ↗</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <div id="loginPanel" class="login-panel" hidden>
+    <div class="login-card"><button id="closeLogin" class="login-close" aria-label="Close">×</button><h2>Welcome to Sasto Jutta</h2><p>Sign in to place orders and track your purchases.</p>
+      <div id="googleButton"></div><small>Secure sign-in powered by Google.</small>
+    </div>
+  </div>
+  <script src="https://accounts.google.com/gsi/client" async defer onload="initializeGoogleSignIn()"></script>
+  <script src="script.js"></script>
+  <script>
+    async function initializeGoogleSignIn() {
+      try {
+        const r = await fetch("/api/config");
+        const c = await r.json();
+        if (c.googleClientId && window.google) {
+          google.accounts.id.initialize({client_id:c.googleClientId,callback:window.handleGoogleCredential});
+          google.accounts.id.renderButton(document.getElementById("googleButton"),{theme:"outline",size:"large",shape:"rectangular",text:"continue_with",width:280});
+        } else {
+          document.getElementById("googleButton").textContent = "Google sign-in needs setup by the store administrator.";
+        }
+      } catch(e) { console.warn("Google sign-in configuration unavailable",e); }
+    }
+  </script>
+</body>
+</html>
